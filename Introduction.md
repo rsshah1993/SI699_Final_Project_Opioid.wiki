@@ -1,1 +1,5 @@
-For our SI699 capstone project, we decided to analyze the effect of the Comprehensive Addiction and Recovery Act on drug-related subreddits in order to evaluate how online communities were influenced by national opioid policy. We used regression discontinuity to show significant causation in text and network outcome variables.
+The Comprehensive Addiction and Recovery Act was signed into law on June 22, 2016. It allowed $181 million per year for the purpose of increasing access to opioid treatment and intervention. It took effect on January 1, 2017.  
+
+Thus, we used 1/1/2017 as our discontinuity point. If we could find significant differences in our outcome variables before and after this day, we would have reason to believe that CARA caused this change.  
+
+Next we came up with outcome variables that might have been affected by the policy.
