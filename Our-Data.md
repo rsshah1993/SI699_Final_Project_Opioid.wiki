@@ -1,9 +1,9 @@
 Our data came from multiple subreddits from 2008-2017, including...
 
--r/Opiates 
--r/Drugs 
--r/Kratom
--r/Methadone
+-r/Opiates   
+-r/Drugs   
+-r/Kratom  
+-r/Methadone  
 -r/Heroin
 -r/Pharmacy
 -r/askdrugs
